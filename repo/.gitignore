@@ -1,0 +1,16 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Ruserdata
+
+# OS / editor junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+~$*
+*.tmp
+
+# Large or redistributed data
+*.zip

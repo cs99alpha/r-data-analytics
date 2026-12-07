@@ -1,0 +1,20 @@
+Package: rshowcase
+Title: Data Analytics Projects in R
+Version: 0.1.0
+Description: Dependency list used by the CI workflow to run the analyses.
+License: MIT + file LICENSE
+Imports:
+    boot,
+    car,
+    caret,
+    e1071,
+    fastDummies,
+    forecast,
+    greybox,
+    klaR,
+    knitr,
+    pROC,
+    rmarkdown,
+    TSA,
+    tseries,
+    zoo
